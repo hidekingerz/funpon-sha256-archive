@@ -59,10 +59,15 @@ Sources/Funpon/                    部品
 Tests/FunponTests/                 swift-testing
 .claude/skills/funpon/SKILL.md     スキル
 .claude/skills/funpon/design-system.md  デザインシステムの文書（唯一の正）
-README.md                          使い方と、文書へのリンク
+README.md                          命名の由来、使い方、文書へのリンク
 ```
 
 - 版は git タグ `vX.Y.Z` で管理する。アプリは `from:` で取り込む。
+- README の冒頭に、命名の由来を書く（ユーザーの要望）。書く内容は次のとおり。
+  - 粉本は、狩野派などの絵師が手本として写した下絵のこと。
+  - 決まった型を写して、同じ品質を保つためのものだった。
+  - このパッケージも、fuda と tatami が同じ型を使い、同じ操作感を保つためのもの。
+  - fuda（札）、tatami（畳）と同じく、日本の古い暮らしや文化から名前を取っている。
 
 ### 部品（Sources/Funpon）
 
